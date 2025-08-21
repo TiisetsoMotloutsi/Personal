@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Journey | Best Friends Forever</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* General Styles */
+body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; }
+header.hero { background: #ffb6c1; color: white; text-align: center; padding: 50px 20px; }
+header.hero h1 { margin: 0; font-size: 2.5em; }
+section { padding: 50px 20px; }
+h2 { text-align: center; margin-bottom: 30px; }
+
+/* Slideshow Styles */
+.slideshow-container { position: relative; max-width: 800px; margin: auto; }
+.slide { display: none; border-radius: 15px; overflow: hidden; }
+.slide img, .slide video { width: 100%; border-radius: 15px; display: block; }
+.prev, .next {
+    cursor: pointer; position: absolute; top: 50%; padding: 16px;
+    color: white; font-weight: bold; font-size: 24px; user-select: none;
+    background: rgba(0,0,0,0.5); border-radius: 3px;
+    transform: translateY(-50%);
+}
+.next { right: 0; }
+.prev:hover, .next:hover { background-color: rgba(0,0,0,0.8); }
+.dot-container { text-align: center; margin-top: 15px; }
+.dot {
+    cursor: pointer; height: 15px; width: 15px; margin: 0 5px;
+    background-color: #bbb; border-radius: 50%; display: inline-block;
+    transition: background-color 0.6s ease;
+}
+.active, .dot:hover { background-color: #ff5a82; }
+
+/* Timeline Styles */
+.timeline-container { max-width: 800px; margin: auto; }
+.timeline-item { margin-bottom: 30px; text-align: center; }
+.timeline-item img { max-width: 200px; border-radius: 10px; margin-top: 10px; }
+
+/* Music Toggle Button */
+#music-toggle { position: fixed; top: 20px; right: 20px; padding: 10px 15px; background: #ff5a82; color: white; border: none; border-radius: 5px; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bg-music" autoplay loop>
+    <source src="music/janet_jackson_i_get_lonely_mp3_33898.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+<button id="music-toggle">Pause Music</button>
+
+<!-- Header -->
+<header class="hero">
+    <h1>Our Journey Together ❤️</h1>
+    <p>Celebrating the memories, laughter, and everything in between.</p>
+</header>
+
+<!-- Slideshow Section -->
+<section class="gallery">
+<h2>Our Favorite Memories</h2>
+<div class="slideshow-container">
+    <!-- Image Slides -->
+    <div class="slide fade"><img src="images/photo1.jpeg" alt="Memory 1"></div>
+    <div class="slide fade"><img src="images/photo3.jpeg" alt="Memory 3"></div>
+    <div class="slide fade"><img src="images/photo4.jpeg" alt="Memory 4"></div>
+    <div class="slide fade"><img src="images/photo5.jpeg" alt="Memory 5"></div>
+    <div class="slide fade"><img src="images/WhatsApp Image 2025-08-21 at 11.57.54.jpeg" alt="Memory 7"></div>
+    <div class="slide fade"><img src="images/WhatsApp Image 2025-08-21 at 11.57.55.jpeg" alt="Memory 8"></div>
+
+
+    <!-- Navigation Arrows -->
+    <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+    <a class="next" onclick="changeSlide(1)">&#10095;</a>
+</div>
+
+<!-- Dots -->
+<div class="dot-container">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+    <span class="dot" onclick="currentSlide(4)"></span>
+    <span class="dot" onclick="currentSlide(5)"></span>
+    <span class="dot" onclick="currentSlide(6)"></span>
+    <span class="dot" onclick="currentSlide(7)"></span>
+    <span class="dot" onclick="currentSlide(8)"></span>
+    <span class="dot" onclick="currentSlide(9)"></span>
+    <span class="dot" onclick="currentSlide(10)"></span>
+</div>
+</section>
+
+<!-- Things I Love About You -->
+<section class="love-list">
+<h2>Things I Love About You 💕</h2>
+<ul>
+    <li>Your beautiful smile</li>
+    <li>How you always support me</li>
+    <li>Your Goofiness</li>
+    <li>Your kindness and loyalty</li>
+</ul>
+</section>
+
+<!-- Timeline -->
+<section class="timeline">
+<h2>Our Journey</h2>
+<div class="timeline-container">
+    <div class="timeline-item">
+        <span>2015</span>
+        <img src="images/photo7.jpeg" alt="2015 Event">
+        <p>Stealing Extreme the time there was a function at your place.</p>
+    </div>
+    <div class="timeline-item">
+        <span>2019</span>
+        <img src="images/WhatsApp Image 2025-08-21 at 11.47.01.jpeg" alt="2019 Event">
+        <p>Going to church together.</p>
+    </div>
+    <div class="timeline-item">
+        <span>2021</span>
+        <img src="images/photo6.jpeg" alt="2021 Event">
+        <p>Our first drinking experience.</p>
+    </div>
+    <div class="timeline-item">
+        <span>2023</span>
+        <img src="images/photo8.jpeg" alt="2023 Visit">
+        <p>When you came to stay with me in Pta.</p>
+    </div>
+    <div class="timeline-item">
+        <span>2024</span>
+        <img src="images/WhatsApp Image 2025-08-21 at 11.36.11.jpeg" alt="2024 Move">
+        <p>When I moved to Jhb.</p>
+    </div>
+    <div class="timeline-item">
+        <span>2025</span>
+        <img src="images/photo2.jpeg" alt="2025 Crazy Night">
+        <p>One of the crazy nights.</p>
+    </div>
+</div>
+</section>
+
+<!-- Heartfelt Message -->
+<section class="message">
+<h2>A Letter to You</h2>
+<p>
+Dear Bestie,<br>
+Words can’t describe how much you mean to me. Thank you for being my rock! Haii!! Angazi.<br>
+Here’s to many more years of friendship and unforgettable moments.<br>
+Love always, Tiisetso ❤️
+</p>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>Made with ❤️ by Tiisetso</p>
+</footer>
+
+<!-- Scripts -->
+<script>
+// Music Toggle
+const bgMusic = document.getElementById('bg-music');
+const musicToggle = document.getElementById('music-toggle');
+musicToggle.addEventListener('click', () => {
+    if(bgMusic.paused) {
+        bgMusic.play();
+        musicToggle.textContent = "Pause Music";
+    } else {
+        bgMusic.pause();
+        musicToggle.textContent = "Play Music";
+    }
+});
+
+// Slideshow
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function changeSlide(n) { showSlides(slideIndex += n); }
+function currentSlide(n) { showSlides(slideIndex = n); }
+
+function showSlides(n) {
+    let slides = document.getElementsByClassName("slide");
+    let dots = document.getElementsByClassName("dot");
+
+    if (n > slides.length) { slideIndex = 1; }
+    if (n < 1) { slideIndex = slides.length; }
+
+    for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+        let video = slides[i].querySelector("video");
+        if (video) video.pause();
+    }
+
+    slides[slideIndex - 1].style.display = "block";
+    for (let i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+    }
+    dots[slideIndex - 1].className += " active";
+
+    let currentVideo = slides[slideIndex - 1].querySelector("video");
+    if (currentVideo) {
+        currentVideo.currentTime = 0;
+        currentVideo.play();
+    }
+}
+
+// Auto-slide every 6 seconds
+setInterval(() => { changeSlide(1); }, 6000);
+</script>
+
+</body>
+</html>

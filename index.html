@@ -1,209 +1,209 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE_html>
+<html_lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Journey | Best Friends Forever</title>
-<link rel="stylesheet" href="style.css">
+<meta_charset="UTF-8">
+<meta_name="viewport"_content="width=device-width,_initial-scale=1.0">
+<title>Our_Journey_|_Best_Friends_Forever</title>
+<link_rel="stylesheet"_href="style.css">
 <style>
-/* General Styles */
-body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; }
-header.hero { background: #ffb6c1; color: white; text-align: center; padding: 50px 20px; }
-header.hero h1 { margin: 0; font-size: 2.5em; }
-section { padding: 50px 20px; }
-h2 { text-align: center; margin-bottom: 30px; }
+/*_General_Styles_*/
+body_{_font-family:_Arial,_sans-serif;_margin:_0;_background:_#f9f9f9;_}
+header.hero_{_background:_#ffb6c1;_color:_white;_text-align:_center;_padding:_50px_20px;_}
+header.hero_h1_{_margin:_0;_font-size:_2.5em;_}
+section_{_padding:_50px_20px;_}
+h2_{_text-align:_center;_margin-bottom:_30px;_}
 
-/* Slideshow Styles */
-.slideshow-container { position: relative; max-width: 800px; margin: auto; }
-.slide { display: none; border-radius: 15px; overflow: hidden; }
-.slide img, .slide video { width: 100%; border-radius: 15px; display: block; }
-.prev, .next {
-    cursor: pointer; position: absolute; top: 50%; padding: 16px;
-    color: white; font-weight: bold; font-size: 24px; user-select: none;
-    background: rgba(0,0,0,0.5); border-radius: 3px;
-    transform: translateY(-50%);
+/*_Slideshow_Styles_*/
+.slideshow-container_{_position:_relative;_max-width:_800px;_margin:_auto;_}
+.slide_{_display:_none;_border-radius:_15px;_overflow:_hidden;_}
+.slide_img,_.slide_video_{_width:_100%;_border-radius:_15px;_display:_block;_}
+.prev,_.next_{
+____cursor:_pointer;_position:_absolute;_top:_50%;_padding:_16px;
+____color:_white;_font-weight:_bold;_font-size:_24px;_user-select:_none;
+____background:_rgba(0,0,0,0.5);_border-radius:_3px;
+____transform:_translateY(-50%);
 }
-.next { right: 0; }
-.prev:hover, .next:hover { background-color: rgba(0,0,0,0.8); }
-.dot-container { text-align: center; margin-top: 15px; }
-.dot {
-    cursor: pointer; height: 15px; width: 15px; margin: 0 5px;
-    background-color: #bbb; border-radius: 50%; display: inline-block;
-    transition: background-color 0.6s ease;
+.next_{_right:_0;_}
+.prev:hover,_.next:hover_{_background-color:_rgba(0,0,0,0.8);_}
+.dot-container_{_text-align:_center;_margin-top:_15px;_}
+.dot_{
+____cursor:_pointer;_height:_15px;_width:_15px;_margin:_0_5px;
+____background-color:_#bbb;_border-radius:_50%;_display:_inline-block;
+____transition:_background-color_0.6s_ease;
 }
-.active, .dot:hover { background-color: #ff5a82; }
+.active,_.dot:hover_{_background-color:_#ff5a82;_}
 
-/* Timeline Styles */
-.timeline-container { max-width: 800px; margin: auto; }
-.timeline-item { margin-bottom: 30px; text-align: center; }
-.timeline-item img { max-width: 200px; border-radius: 10px; margin-top: 10px; }
+/*_Timeline_Styles_*/
+.timeline-container_{_max-width:_800px;_margin:_auto;_}
+.timeline-item_{_margin-bottom:_30px;_text-align:_center;_}
+.timeline-item_img_{_max-width:_200px;_border-radius:_10px;_margin-top:_10px;_}
 
-/* Music Toggle Button */
-#music-toggle { position: fixed; top: 20px; right: 20px; padding: 10px 15px; background: #ff5a82; color: white; border: none; border-radius: 5px; cursor: pointer; }
+/*_Music_Toggle_Button_*/
+#music-toggle_{_position:_fixed;_top:_20px;_right:_20px;_padding:_10px_15px;_background:_#ff5a82;_color:_white;_border:_none;_border-radius:_5px;_cursor:_pointer;_}
 </style>
 </head>
 <body>
 
-<!-- Background Music -->
-<audio id="bg-music" autoplay loop>
-    <source src="music/janet_jackson_i_get_lonely_mp3_33898.mp3" type="audio/mpeg">
-    Your browser does not support the audio element.
+<!--_Background_Music_-->
+<audio_id="bg-music"_autoplay_loop>
+____<source_src="music/janet_jackson_i_get_lonely_mp3_33898.mp3"_type="audio/mpeg">
+____Your_browser_does_not_support_the_audio_element.
 </audio>
-<button id="music-toggle">Pause Music</button>
+<button_id="music-toggle">Pause_Music</button>
 
-<!-- Header -->
-<header class="hero">
-    <h1>Our Journey Together ❤️</h1>
-    <p>Celebrating the memories, laughter, and everything in between.</p>
+<!--_Header_-->
+<header_class="hero">
+____<h1>Our_Journey_Together_❤️</h1>
+____<p>Celebrating_the_memories,_laughter,_and_everything_in_between.</p>
 </header>
 
-<!-- Slideshow Section -->
-<section class="gallery">
-<h2>Our Favorite Memories</h2>
-<div class="slideshow-container">
-    <!-- Image Slides -->
-    <div class="slide fade"><img src="images/photo1.jpeg" alt="Memory 1"></div>
-    <div class="slide fade"><img src="images/photo3.jpeg" alt="Memory 3"></div>
-    <div class="slide fade"><img src="images/photo4.jpeg" alt="Memory 4"></div>
-    <div class="slide fade"><img src="images/photo5.jpeg" alt="Memory 5"></div>
-    <div class="slide fade"><img src="images/WhatsApp Image 2025-08-21 at 11.57.54.jpeg" alt="Memory 7"></div>
-    <div class="slide fade"><img src="images/WhatsApp Image 2025-08-21 at 11.57.55.jpeg" alt="Memory 8"></div>
+<!--_Slideshow_Section_-->
+<section_class="gallery">
+<h2>Our_Favorite_Memories</h2>
+<div_class="slideshow-container">
+____<!--_Image_Slides_-->
+____<div_class="slide_fade"><img_src="images/photo1.jpeg"_alt="Memory_1"></div>
+____<div_class="slide_fade"><img_src="images/photo3.jpeg"_alt="Memory_3"></div>
+____<div_class="slide_fade"><img_src="images/photo4.jpeg"_alt="Memory_4"></div>
+____<div_class="slide_fade"><img_src="images/photo5.jpeg"_alt="Memory_5"></div>
+____<div_class="slide_fade"><img_src="images/WhatsApp_Image_2025-08-21_at_11.57.54.jpeg"_alt="Memory_7"></div>
+____<div_class="slide_fade"><img_src="images/WhatsApp_Image_2025-08-21_at_11.57.55.jpeg"_alt="Memory_8"></div>
 
 
-    <!-- Navigation Arrows -->
-    <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
-    <a class="next" onclick="changeSlide(1)">&#10095;</a>
+____<!--_Navigation_Arrows_-->
+____<a_class="prev"_onclick="changeSlide(-1)">&#10094;</a>
+____<a_class="next"_onclick="changeSlide(1)">&#10095;</a>
 </div>
 
-<!-- Dots -->
-<div class="dot-container">
-    <span class="dot" onclick="currentSlide(1)"></span>
-    <span class="dot" onclick="currentSlide(2)"></span>
-    <span class="dot" onclick="currentSlide(3)"></span>
-    <span class="dot" onclick="currentSlide(4)"></span>
-    <span class="dot" onclick="currentSlide(5)"></span>
-    <span class="dot" onclick="currentSlide(6)"></span>
-    <span class="dot" onclick="currentSlide(7)"></span>
-    <span class="dot" onclick="currentSlide(8)"></span>
-    <span class="dot" onclick="currentSlide(9)"></span>
-    <span class="dot" onclick="currentSlide(10)"></span>
+<!--_Dots_-->
+<div_class="dot-container">
+____<span_class="dot"_onclick="currentSlide(1)"></span>
+____<span_class="dot"_onclick="currentSlide(2)"></span>
+____<span_class="dot"_onclick="currentSlide(3)"></span>
+____<span_class="dot"_onclick="currentSlide(4)"></span>
+____<span_class="dot"_onclick="currentSlide(5)"></span>
+____<span_class="dot"_onclick="currentSlide(6)"></span>
+____<span_class="dot"_onclick="currentSlide(7)"></span>
+____<span_class="dot"_onclick="currentSlide(8)"></span>
+____<span_class="dot"_onclick="currentSlide(9)"></span>
+____<span_class="dot"_onclick="currentSlide(10)"></span>
 </div>
 </section>
 
-<!-- Things I Love About You -->
-<section class="love-list">
-<h2>Things I Love About You 💕</h2>
+<!--_Things_I_Love_About_You_-->
+<section_class="love-list">
+<h2>Things_I_Love_About_You_💕</h2>
 <ul>
-    <li>Your beautiful smile</li>
-    <li>How you always support me</li>
-    <li>Your Goofiness</li>
-    <li>Your kindness and loyalty</li>
+____<li>Your_beautiful_smile</li>
+____<li>How_you_always_support_me</li>
+____<li>Your_Goofiness</li>
+____<li>Your_kindness_and_loyalty</li>
 </ul>
 </section>
 
-<!-- Timeline -->
-<section class="timeline">
-<h2>Our Journey</h2>
-<div class="timeline-container">
-    <div class="timeline-item">
-        <span>2015</span>
-        <img src="images/photo7.jpeg" alt="2015 Event">
-        <p>Stealing Extreme the time there was a function at your place.</p>
-    </div>
-    <div class="timeline-item">
-        <span>2019</span>
-        <img src="images/WhatsApp Image 2025-08-21 at 11.47.01.jpeg" alt="2019 Event">
-        <p>Going to church together.</p>
-    </div>
-    <div class="timeline-item">
-        <span>2021</span>
-        <img src="images/photo6.jpeg" alt="2021 Event">
-        <p>Our first drinking experience.</p>
-    </div>
-    <div class="timeline-item">
-        <span>2023</span>
-        <img src="images/photo8.jpeg" alt="2023 Visit">
-        <p>When you came to stay with me in Pta.</p>
-    </div>
-    <div class="timeline-item">
-        <span>2024</span>
-        <img src="images/WhatsApp Image 2025-08-21 at 11.36.11.jpeg" alt="2024 Move">
-        <p>When I moved to Jhb.</p>
-    </div>
-    <div class="timeline-item">
-        <span>2025</span>
-        <img src="images/photo2.jpeg" alt="2025 Crazy Night">
-        <p>One of the crazy nights.</p>
-    </div>
+<!--_Timeline_-->
+<section_class="timeline">
+<h2>Our_Journey</h2>
+<div_class="timeline-container">
+____<div_class="timeline-item">
+________<span>2015</span>
+________<img_src="images/photo7.jpeg"_alt="2015_Event">
+________<p>Stealing_Extreme_the_time_there_was_a_function_at_your_place.</p>
+____</div>
+____<div_class="timeline-item">
+________<span>2019</span>
+________<img_src="images/WhatsApp_Image_2025-08-21_at_11.47.01.jpeg"_alt="2019_Event">
+________<p>Going_to_church_together.</p>
+____</div>
+____<div_class="timeline-item">
+________<span>2021</span>
+________<img_src="images/photo6.jpeg"_alt="2021_Event">
+________<p>Our_first_drinking_experience.</p>
+____</div>
+____<div_class="timeline-item">
+________<span>2023</span>
+________<img_src="images/photo8.jpeg"_alt="2023_Visit">
+________<p>When_you_came_to_stay_with_me_in_Pta.</p>
+____</div>
+____<div_class="timeline-item">
+________<span>2024</span>
+________<img_src="images/WhatsApp_Image_2025-08-21_at_11.36.11.jpeg"_alt="2024_Move">
+________<p>When_I_moved_to_Jhb.</p>
+____</div>
+____<div_class="timeline-item">
+________<span>2025</span>
+________<img_src="images/photo2.jpeg"_alt="2025_Crazy_Night">
+________<p>One_of_the_crazy_nights.</p>
+____</div>
 </div>
 </section>
 
-<!-- Heartfelt Message -->
-<section class="message">
-<h2>A Letter to You</h2>
+<!--_Heartfelt_Message_-->
+<section_class="message">
+<h2>A_Letter_to_You</h2>
 <p>
-Dear Bestie,<br>
-Words can’t describe how much you mean to me. Thank you for being my rock! Haii!! Angazi.<br>
-Here’s to many more years of friendship and unforgettable moments.<br>
-Love always, Tiisetso ❤️
+Dear_Bestie,<br>
+Words_can’t_describe_how_much_you_mean_to_me._Thank_you_for_being_my_rock!_Haii!!_Angazi.<br>
+Here’s_to_many_more_years_of_friendship_and_unforgettable_moments.<br>
+Love_always,_Tiisetso_❤️
 </p>
 </section>
 
-<!-- Footer -->
+<!--_Footer_-->
 <footer>
-<p>Made with ❤️ by Tiisetso</p>
+<p>Made_with_❤️_by_Tiisetso</p>
 </footer>
 
-<!-- Scripts -->
+<!--_Scripts_-->
 <script>
-// Music Toggle
-const bgMusic = document.getElementById('bg-music');
-const musicToggle = document.getElementById('music-toggle');
-musicToggle.addEventListener('click', () => {
-    if(bgMusic.paused) {
-        bgMusic.play();
-        musicToggle.textContent = "Pause Music";
-    } else {
-        bgMusic.pause();
-        musicToggle.textContent = "Play Music";
-    }
+//_Music_Toggle
+const_bgMusic_=_document.getElementById('bg-music');
+const_musicToggle_=_document.getElementById('music-toggle');
+musicToggle.addEventListener('click',_()_=>_{
+____if(bgMusic.paused)_{
+________bgMusic.play();
+________musicToggle.textContent_=_"Pause_Music";
+____}_else_{
+________bgMusic.pause();
+________musicToggle.textContent_=_"Play_Music";
+____}
 });
 
-// Slideshow
-let slideIndex = 1;
+//_Slideshow
+let_slideIndex_=_1;
 showSlides(slideIndex);
 
-function changeSlide(n) { showSlides(slideIndex += n); }
-function currentSlide(n) { showSlides(slideIndex = n); }
+function_changeSlide(n)_{_showSlides(slideIndex_+=_n);_}
+function_currentSlide(n)_{_showSlides(slideIndex_=_n);_}
 
-function showSlides(n) {
-    let slides = document.getElementsByClassName("slide");
-    let dots = document.getElementsByClassName("dot");
+function_showSlides(n)_{
+____let_slides_=_document.getElementsByClassName("slide");
+____let_dots_=_document.getElementsByClassName("dot");
 
-    if (n > slides.length) { slideIndex = 1; }
-    if (n < 1) { slideIndex = slides.length; }
+____if_(n_>_slides.length)_{_slideIndex_=_1;_}
+____if_(n_<_1)_{_slideIndex_=_slides.length;_}
 
-    for (let i = 0; i < slides.length; i++) {
-        slides[i].style.display = "none";
-        let video = slides[i].querySelector("video");
-        if (video) video.pause();
-    }
+____for_(let_i_=_0;_i_<_slides.length;_i++)_{
+________slides[i].style.display_=_"none";
+________let_video_=_slides[i].querySelector("video");
+________if_(video)_video.pause();
+____}
 
-    slides[slideIndex - 1].style.display = "block";
-    for (let i = 0; i < dots.length; i++) {
-        dots[i].className = dots[i].className.replace(" active", "");
-    }
-    dots[slideIndex - 1].className += " active";
+____slides[slideIndex_-_1].style.display_=_"block";
+____for_(let_i_=_0;_i_<_dots.length;_i++)_{
+________dots[i].className_=_dots[i].className.replace("_active",_"");
+____}
+____dots[slideIndex_-_1].className_+=_"_active";
 
-    let currentVideo = slides[slideIndex - 1].querySelector("video");
-    if (currentVideo) {
-        currentVideo.currentTime = 0;
-        currentVideo.play();
-    }
+____let_currentVideo_=_slides[slideIndex_-_1].querySelector("video");
+____if_(currentVideo)_{
+________currentVideo.currentTime_=_0;
+________currentVideo.play();
+____}
 }
 
-// Auto-slide every 6 seconds
-setInterval(() => { changeSlide(1); }, 6000);
+//_Auto-slide_every_6_seconds
+setInterval(()_=>_{_changeSlide(1);_},_6000);
 </script>
 
 </body>

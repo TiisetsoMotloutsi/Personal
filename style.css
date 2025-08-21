@@ -1,0 +1,119 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fff8f8;
+    color: #333;
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color: white;
+    padding: 50px 20px;
+}
+
+.hero h1 { font-size: 3rem; }
+
+.gallery { padding: 40px 20px; }
+
+.slideshow-container {
+    position: relative;
+    max-width: 700px;
+    margin: auto;
+}
+
+.slide { display: none; }
+
+.slide img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+    background: rgba(0,0,0,0.4);
+    border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.prev:hover, .next:hover { background: rgba(0,0,0,0.8); }
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover { background-color: #717171; }
+
+.fade { animation: fade 1.5s; }
+@keyframes fade { from {opacity: .4} to {opacity: 1} }
+
+.love-list { background: #ffecec; padding: 30px; }
+.love-list ul { list-style: none; padding: 0; }
+.love-list li { font-size: 1.2rem; margin: 10px 0; }
+
+.timeline { padding: 40px 20px; }
+.timeline-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.timeline-item {
+    background: #fff;
+    border: 2px solid #ffb6c1;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.message {
+    background: #fff0f5;
+    padding: 40px 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    border-top: 2px solid #ffb6c1;
+}
+
+footer { padding: 15px; background: #ff9a9e; color: white; }
+
+#music-toggle {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: #ffb6c1;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.media-container {
+    display: flex;
+    flex-direction: column; /* stack vertically */
+    gap: 10px; /* space between image and video */
+}
+
+.media-container img, 
+.media-container video {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
